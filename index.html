@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="MANHWA CLUB - Discover Manga, Manhwa, Manhua, Anime and Movies.">
+  <title>MANHWA CLUB</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+  <div id="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">M</div>
+        <div>
+          <h1>MANHWA <span>CLUB</span></h1>
+          <small>YOUR UNIVERSE OF STORIES</small>
+        </div>
+      </div>
+      <button class="profile-btn" id="profileBtn">👤</button>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <p class="eyebrow">WELCOME TO MANHWA CLUB</p>
+        <h2>Discover Your<br><span>Next Adventure.</span></h2>
+        <p>Explore Manga, Manhwa, Anime and more.</p>
+      </section>
+
+      <section class="search-section">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search your favourite title..."
+          autocomplete="off"
+        >
+        <button id="searchBtn">⌕</button>
+      </section>
+
+      <section class="categories">
+        <div class="section-heading">
+          <h2>Explore Categories</h2>
+        </div>
+        <div class="category-list">
+          <button class="category active" data-type="all">All</button>
+          <button class="category" data-type="manga">Manga</button>
+          <button class="category" data-type="manhwa">Manhwa</button>
+          <button class="category" data-type="manhua">Manhua</button>
+          <button class="category" data-type="anime">Anime</button>
+          <button class="category" data-type="movie">Movies</button>
+          <button class="category" data-type="tv_series">TV Series</button>
+        </div>
+      </section>
+
+      <section class="library">
+        <div class="section-heading">
+          <h2 id="libraryTitle">Trending Now</h2>
+          <span>EXPLORE</span>
+        </div>
+
+        <div class="content-grid" id="contentGrid">
+          <div class="loading">Loading Library...</div>
+        </div>
+      </section>
+
+      <section class="empty-state" id="emptyState" hidden>
+        <div>📚</div>
+        <h3>No titles found</h3>
+        <p>Try another search or category.</p>
+      </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-page="home">
+        <span>⌂</span>Home
+      </button>
+      <button class="nav-item" data-page="library">
+        <span>▤</span>Library
+      </button>
+      <button class="nav-item" data-page="favorites">
+        <span>♡</span>Favorites
+      </button>
+      <button class="nav-item" data-page="profile">
+        <span>♙</span>Profile
+      </button>
+    </nav>
+
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
