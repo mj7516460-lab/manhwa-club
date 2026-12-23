@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512"
+     height="512"
+     viewBox="0 0 512 512">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#19152f"/>
+      <stop offset="100%" stop-color="#090b12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4a7ff"/>
+      <stop offset="100%" stop-color="#7c5cff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <rect x="105" y="90" width="302" height="332"
+        rx="38" fill="#191f2d"
+        stroke="url(#accent)" stroke-width="12"/>
+
+  <path d="M256 160 L256 350"
+        stroke="#7c5cff" stroke-width="12"
+        stroke-linecap="round"/>
+
+  <path d="M155 175 Q205 150 245 180 L245 330 Q205 300 155 325 Z"
+        fill="url(#accent)"/>
+
+  <path d="M357 175 Q307 150 267 180 L267 330 Q307 300 357 325 Z"
+        fill="#a78bfa"/>
+
+  <text x="256" y="390"
+        text-anchor="middle"
+        font-size="35"
+        font-weight="bold"
+        fill="#ffffff"
+        font-family="Arial">
+    MC
+  </text>
+</svg>
